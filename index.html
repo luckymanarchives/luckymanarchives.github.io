@@ -1,60 +1,102 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Kyle Lucky's Home Page</title>
-    <!-- No modern fonts, we are using classic Times New Roman -->
+    <title>Kyle Lucky's Homepage</title>
 </head>
-<body bgcolor="#008080" text="#000000" link="#0000EE" vlink="#551A8B">
+<body bgcolor="#008080" text="#000000" link="#0000EE" vlink="#551A8B" topmargin="0" leftmargin="0">
 
     <center>
-        <!-- The main classic OS window box -->
-        <table border="3" cellpadding="30" cellspacing="0" bgcolor="#C0C0C0" width="650">
+        <!-- Main Wrapper Table -->
+        <table width="900" cellpadding="0" cellspacing="0" border="1" bordercolor="#808080" bgcolor="#C0C0C0">
+            
+            <!-- Top Title Bar (Dark Blue) -->
             <tr>
-                <td align="center">
-                    
-                    <!-- Header -->
-                    <h1><font face="Arial, Helvetica, sans-serif">Welcome to Kyle's Homepage!</font></h1>
-                    <hr size="2" color="#808080">
-                    
-                    <!-- Your New Photo, boxed -->
-                    <img src="profile.jpg" alt="Kyle Lucky" width="220" style="border: 3px solid #000000; margin: 10px;">
-                    
-                    <h2><font face="Arial, Helvetica, sans-serif">Kyle Lucky U. Peralta</font></h2>
-                    <p><b>BSINFO Student at LSPU</b></p>
-                    <p>Welcome to my corner of the World Wide Web!</p>
-                    
-                    <hr size="2" color="#808080">
-                    
-                    <!-- Navigation Links -->
-                    <h3><font face="Arial, Helvetica, sans-serif">Navigation Menu</font></h3>
-                    <p>
-                        <a href="about.html">[ About Me ]</a> &nbsp;&nbsp;
-                        <a href="gallery.html">[ Gallery ]</a> &nbsp;&nbsp;
-                        <a href="playlist.html">[ Playlist ]</a> &nbsp;&nbsp;
-                        <a href="contact.html">[ Contact ]</a>
-                    </p>
+                <td bgcolor="#000080" height="30">
+                    <font face="Arial, sans-serif" color="#FFFFFF" size="3">
+                        <b>&nbsp; 🏠 luckymanarchives</b>
+                    </font>
+                </td>
+            </tr>
+            
+            <!-- Navigation Bar -->
+            <tr>
+                <td bgcolor="#C0C0C0" align="right" style="padding: 5px;">
+                    <font face="Arial, sans-serif" size="2">
+                        <a href="index.html">Home</a> &nbsp;|&nbsp;
+                        <a href="about.html">About Me</a> &nbsp;|&nbsp;
+                        <a href="hobbies.html">Hobbies</a> &nbsp;|&nbsp;
+                        <a href="gallery.html">Gallery</a> &nbsp;|&nbsp;
+                        <a href="favorites.html">Favorites</a> &nbsp;|&nbsp;
+                        <a href="dreams.html">Dreams</a> &nbsp;|&nbsp;
+                        <a href="playlist.html">Playlist</a> &nbsp;|&nbsp;
+                        <a href="contact.html">Contact</a>
+                    </font>
+                </td>
+            </tr>
 
-                    <hr size="2" color="#808080">
+            <!-- Main Content Area -->
+            <tr>
+                <td bgcolor="#FFFFFF" style="padding: 30px; text-align: center;">
                     
-                    <!-- Filling the empty space with classic 2000s web design! -->
-                    <table border="2" cellpadding="15" cellspacing="0" bgcolor="#FFFFFF" width="90%">
+                    <!-- Photo with classic double border -->
+                    <img src="profile.jpg" alt="Kyle Lucky" width="250" style="border: 4px double #000000; padding: 3px; background: #eee;">
+                    
+                    <h2><font face="Arial, sans-serif" color="#000080">Welcome to my Homepage!</font></h2>
+                    
+                    <p><font face="Arial, sans-serif" size="3">
+                        <b>Kyle Lucky U. Peralta</b><br>
+                        BSINFO Student at LSPU
+                    </font></p>
+
+                    <p><font face="Arial, sans-serif">
+                        Thanks for stopping by! Use the navigation bar at the top to look around.
+                    </font></p>
+
+                    <br>
+
+                    <!-- Classic Marquee and Visitor Counter -->
+                    <table width="90%" border="1" cellpadding="10" cellspacing="0" bgcolor="#C0C0C0" style="border-color: #808080;">
                         <tr>
                             <td align="center">
-                                <marquee scrollamount="3">
-                                    <font color="red"><b>🚧 Welcome to my website! More updates coming soon! 🚧</b></font>
+                                <marquee scrollamount="4">
+                                    <font color="#FF0000" face="Arial, sans-serif"><b>🚧 Welcome to my website! More updates coming soon! 🚧</b></font>
                                 </marquee>
-                                <br>
-                                <p>You are visitor number:</p>
-                                <!-- A classic fake hit counter -->
-                                <font face="Courier New" size="5" color="green">
-                                    <b>0 0 4 2 7 9</b>
-                                </font>
+                                <br><br>
+                                <font face="Arial, sans-serif" size="2">You are visitor number:</font><br>
+                                <!-- Fake hit counter -->
+                                <font face="Courier New" size="5" color="#008000"><b>0 0 4 2 8 1</b></font>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br><br>
+
+                    <!-- Music Player -->
+                    <table border="1" cellpadding="10" cellspacing="0" bgcolor="#E0E0E0" style="border-color: #808080;">
+                        <tr>
+                            <td align="center">
+                                <font face="Arial, sans-serif" size="2"><b>🎵 Now Playing: My Favorite Song 🎵</b></font><br><br>
+                                <!-- HTML5 Audio Player -->
+                                <audio controls>
+                                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                                    Your browser does not support the audio element.
+                                </audio>
                             </td>
                         </tr>
                     </table>
 
                 </td>
             </tr>
+            
+            <!-- Footer -->
+            <tr>
+                <td bgcolor="#C0C0C0" align="center" style="padding: 10px;">
+                    <font face="Arial, sans-serif" size="1" color="#555555">
+                        Best viewed in Internet Explorer at 1024x768 resolution. © 2024
+                    </font>
+                </td>
+            </tr>
+
         </table>
     </center>
 
