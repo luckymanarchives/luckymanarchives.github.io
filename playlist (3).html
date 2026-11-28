@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playlist | luckymanarchives</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Keeps the playlist table inside the window on every screen size */
+  .table-wrap { width: 100%; max-width: 100%; overflow-x: auto; }
+  .playlist { width: 100%; max-width: 100%; margin-left: 0; margin-right: 0; box-sizing: border-box; table-layout: auto; }
+  .playlist th, .playlist td { box-sizing: border-box; overflow-wrap: anywhere; vertical-align: top; }
+  .playlist th:first-child, .playlist td:first-child { width: 1%; white-space: nowrap; text-align: center; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">luckymanarchives</a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="favorites.html">Favorites</a></li><li><a href="dreams.html">Dreams</a></li><li><a href="playlist.html" class="active" aria-current="page">Playlist</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</header>
+<main>
+
+<h1>My Playlist</h1>
+<p class="lead">The sounds behind this website: heavy riffs, big vocals, and late-night energy.</p>
+<div class="table-wrap">
+<table class="playlist">
+  <tr><th>#</th><th>Song</th><th>Artist</th><th>Mood</th></tr>
+  <tr><td>1</td><td>Curse</td><td>Architects</td><td>Intense &amp; cathartic</td></tr>
+  <tr><td>2</td><td>Elegy</td><td>Architects</td><td>Dark &amp; emotional</td></tr>
+  <tr><td>3</td><td>God Is a Weapon</td><td>Falling In Reverse</td><td>Defiant &amp; fired up</td></tr>
+  <tr><td>4</td><td>Fangs</td><td>Loathe</td><td>Raw &amp; aggressive</td></tr>
+</table>
+</div>
+<div class="statusbar"><span>Done</span><span>luckymanarchives.github.io</span></div>
+</main>
+<footer class="site-footer">
+  <div class="player">
+    <p class="titlebar">Media Player</p>
+    <!-- Spotify embed: HTML only, no JavaScript needed -->
+    <iframe title="Background playlist on Spotify" src="https://open.spotify.com/embed/playlist/5Syu3GWtl7iAOEGdpUkKkJ?utm_source=generator&amp;theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <div class="taskbar">
+    <a class="start" href="index.html">Start</a>
+    <span class="task">Playlist</span>
+    <span class="copy">&copy; 2026 Kyle Lucky U. Peralta &middot; ITEC 101 &middot; LSPU</span>
+  </div>
+</footer>
+</body>
+</html>
