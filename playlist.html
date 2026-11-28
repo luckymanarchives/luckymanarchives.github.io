@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Playlist | luckymanarchives</title>
 <link rel="stylesheet" href="style.css">
+<style>
+  /* Keeps the playlist table inside the window on every screen size */
+  .table-wrap { width: 100%; overflow-x: auto; }
+  .playlist { width: 100%; max-width: 100%; table-layout: fixed; box-sizing: border-box; }
+  .playlist th, .playlist td { overflow-wrap: anywhere; vertical-align: top; }
+  .playlist th:nth-child(1), .playlist td:nth-child(1) { width: 12%; }
+  .playlist th:nth-child(2), .playlist td:nth-child(2) { width: 32%; }
+  .playlist th:nth-child(3), .playlist td:nth-child(3) { width: 28%; }
+  .playlist th:nth-child(4), .playlist td:nth-child(4) { width: 28%; }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -14,14 +24,16 @@
 <main>
 
 <h1>My Playlist</h1>
-<p class="lead">The sounds behind this website: warm beats, soft piano, late-night focus.</p>
-<table>
+<p class="lead">The sounds behind this website: heavy riffs, big vocals, and late-night energy.</p>
+<div class="table-wrap">
+<table class="playlist">
   <tr><th>#</th><th>Song</th><th>Artist</th><th>Mood</th></tr>
-  <tr><td>1</td><td>[Song title]</td><td>[Artist]</td><td>[Mood]</td></tr>
-  <tr><td>2</td><td>[Song title]</td><td>[Artist]</td><td>[Mood]</td></tr>
-  <tr><td>3</td><td>[Song title]</td><td>[Artist]</td><td>[Mood]</td></tr>
-  <tr><td>4</td><td>[Song title]</td><td>[Artist]</td><td>[Mood]</td></tr>
+  <tr><td>1</td><td>Curse</td><td>Architects</td><td>Intense &amp; cathartic</td></tr>
+  <tr><td>2</td><td>Elegy</td><td>Architects</td><td>Dark &amp; emotional</td></tr>
+  <tr><td>3</td><td>God Is a Weapon</td><td>Falling In Reverse</td><td>Defiant &amp; fired up</td></tr>
+  <tr><td>4</td><td>Fangs</td><td>Loathe</td><td>Raw &amp; aggressive</td></tr>
 </table>
+</div>
 <div class="statusbar"><span>Done</span><span>luckymanarchives.github.io</span></div>
 </main>
 <footer class="site-footer">
