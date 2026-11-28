@@ -1,45 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home | luckymanarchives</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle Lucky | Home</title>
+    <!-- Google Fonts for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Built-in CSS to fix the missing style.css issue and make it look great */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 800px;
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* Profile Photo Styling */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #e0e0e0;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #222;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        /* The new "Design" to fill the empty space */
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .link-card {
+            display: block;
+            background: #ffffff;
+            padding: 25px 20px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #333;
+            border: 1px solid #eaeaea;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            border-color: #007bff;
+        }
+
+        .link-card .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .link-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #007bff;
+        }
+        
+        .link-card p {
+            font-size: 0.85rem;
+            color: #777;
+            margin-top: 5px;
+        }
+    </style>
 </head>
 <body>
-<header class="site-header">
-  <a class="logo" href="index.html">luckymanarchives</a>
-  <nav aria-label="Main navigation"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="favorites.html">Favorites</a></li><li><a href="dreams.html">Dreams</a></li><li><a href="playlist.html">Playlist</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-</header>
-<main>
 
-<p class="titlebar">welcome.html</p>
-<section class="welcome">
-  <img class="avatar" src="profile.jpg" alt="Portrait of Kyle Lucky U. Peralta">
-  <h1>WELCOME</h1>
-  <p class="greet">Hi, I'm Lucky Peralta.</p>
-  <p class="lead">I'm a BSINFO student at Laguna State Polytechnic University, San Pablo Campus. I love being around wonderful, kind-hearted people. Here you'll find the basics about me.</p>
-  <blockquote class="tagline">"Peace runs deeper than words."</blockquote>
-  <a class="btn" href="about.html">Learn more</a>
-</section>
-<section class="cards">
-  <a class="card" href="hobbies.html"><h2>Hobbies</h2><p>What I do when the day is done.</p></a>
-  <a class="card" href="favorites.html"><h2>Favorites</h2><p>Songs, food, places, and more.</p></a>
-  <a class="card" href="dreams.html"><h2>Dreams</h2><p>Where I'm headed next.</p></a>
-</section>
-<div class="statusbar"><span>Done</span><span>luckymanarchives.github.io</span></div>
-</main>
-<footer class="site-footer">
-  <div class="player">
-    <p class="titlebar">Media Player</p>
-    <!-- Spotify embed: HTML only, no JavaScript needed -->
-    <iframe title="Background song on Spotify" src="https://open.spotify.com/embed/track/4sUTagdmyuyAxd7RvbygpQ?utm_source=generator&amp;theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-  </div>
-  <div class="taskbar">
-    <a class="start" href="index.html">Start</a>
-    <span class="task">Home</span>
-    <span class="copy">&copy; 2026 Kyle Lucky U. Peralta &middot; ITEC 101 &middot; LSPU</span>
-  </div>
-</footer>
+    <div class="container">
+        <!-- 1. Your New Photo -->
+        <img src="profile.jpg" alt="Kyle Lucky Profile Photo" class="profile-img">
+
+        <!-- 2. Text -->
+        <h1>Kyle Lucky U. Peralta</h1>
+        <p class="subtitle">BSINFO Student at LSPU • Welcome to my website!</p>
+
+        <!-- 3. The Design to fill the bottom space -->
+        <div class="link-grid">
+            
+            <a href="about.html" class="link-card">
+                <span class="icon">👤</span>
+                <h3>About Me</h3>
+                <p>Get to know my background</p>
+            </a>
+
+            <a href="gallery.html" class="link-card">
+                <span class="icon">📸</span>
+                <h3>Gallery</h3>
+                <p>Memories and moments</p>
+            </a>
+
+            <a href="playlist.html" class="link-card">
+                <span class="icon">🎵</span>
+                <h3>Playlist</h3>
+                <p>Music I love listening to</p>
+            </a>
+
+            <a href="contact.html" class="link-card">
+                <span class="icon">✉️</span>
+                <h3>Contact</h3>
+                <p>Let's get in touch</p>
+            </a>
+
+        </div>
+    </div>
+
 </body>
 </html>
